@@ -1,2 +1,4 @@
 [MyReads Udacity Project #7 overview](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/MyReads-Udacity-Project-walkthrough)
 * [Setting up the project](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Setting-up-the-project)
+
+* [Planning the application](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Planning-the-application)
