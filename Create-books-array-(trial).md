@@ -30,7 +30,7 @@ componentDidMount(){
 
 This function is going to invoked by react whenever that component is mounted to the view, calling BooksAPI.getAll() will return us a promise.  	
 
-
+--------------------------
 5. From  fetch ```books``` from ```BooksShelf```: 
 
 ```Javascript
