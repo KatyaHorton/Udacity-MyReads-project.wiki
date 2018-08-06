@@ -12,3 +12,5 @@ Application walk through:
 [3. Link and Route components, import and use](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Link-and-Rout-components,-import-and-use)
 
 [4. Create temporary books array](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Create-temporary-books-array)
+
+[5. Add query to BooksSearch]()
