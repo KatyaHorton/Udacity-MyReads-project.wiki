@@ -8,3 +8,5 @@ Application walk through:
 [1. Create 'BooksShelf' and 'BooksSearch' components](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Create-'SearchBooks'-component)
 
 [2. Installing ReactRouter](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Installing-ReactRouter)
+
+[3. Link and Rout components, import and use]()
