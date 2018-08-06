@@ -9,4 +9,4 @@ Application walk through:
 
 [2. Installing ReactRouter](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Installing-ReactRouter)
 
-[3. Link and Rout components, import and use]()
+[3. Link and Rout components, import and use](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Link-and-Rout-components,-import-and-use)
