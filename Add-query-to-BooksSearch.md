@@ -1,0 +1,1 @@
+Add query to BooksSearch
