@@ -5,4 +5,4 @@
 
 Application walk through: 
 
-1. Installing ReactRouter()
+[1. Installing ReactRouter](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Installing-ReactRouter)
