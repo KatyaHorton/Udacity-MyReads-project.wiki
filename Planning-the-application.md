@@ -13,11 +13,11 @@ Structure of a components:
 
 2. Component : 
 
-  1) States
+  - States
 
-  2) Functions 
+  - Functions 
 
-  3) Render 
+  - Render 
 
 3. Exports
 
