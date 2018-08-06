@@ -1,0 +1,1 @@
+Create temporary books array
