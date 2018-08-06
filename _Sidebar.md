@@ -13,4 +13,4 @@ Application walk through:
 
 [4. Create temporary books array](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Create-temporary-books-array)
 
-[5. Add query to BooksSearch]()
+[5. Add query to BooksSearch](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Add-query-to-BooksSearch)
