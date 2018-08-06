@@ -2,3 +2,7 @@
 * [Setting up the project](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Setting-up-the-project)
 
 * [Planning the application](https://github.com/KatyaHorton/Udacity-MyReads-project/wiki/Planning-the-application)
+
+Application walk through: 
+
+1. Installing ReactRouter()
