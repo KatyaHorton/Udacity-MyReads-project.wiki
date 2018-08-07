@@ -28,4 +28,6 @@ export default Book
 ```
 
 
-2. Import ```Book``` component in ```BooksSearch``` and ```BooksShelf```
+2. Import ```Book``` component in ```BooksSearch``` and ```BooksShelf```, add necessary props
+
+3. 	<Book book= { book } />
